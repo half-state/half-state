@@ -2,7 +2,7 @@
 
 i break things out of boredom and occasionally build them too.
 
-**skills:** js, html, css, php  
+**skills:** none so far other than digging in network until i find something
 **occupation:** (un)professional pentester
 
 if somethings exploitable, i'll find it. if its my own code, i'll fix it in a few years.
