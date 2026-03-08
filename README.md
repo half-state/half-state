@@ -9,4 +9,4 @@ if somethings exploitable, i'll find it. if its my own code, i'll fix it in a fe
 
 ---
 
-feel free to look around. most of it is experiments and stuff i built at 2am.
+feel free to look around.
